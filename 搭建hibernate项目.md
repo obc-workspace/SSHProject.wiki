@@ -5,52 +5,54 @@
  获取它的configuration，通过configuration得到SessionFactory，通过SessionFactory得到session之后就可以操作数据库了。
 
 3、数据库中建立表（这里使用mysql数据库）
-_CREATE TABLE user (_
-   _id INT(10) NOT NULL,_
-   _name VARCHAR(50) NOT NULL,_
-   _age INT(3) NOT NULL,_
-   _PRIMARY KEY ('id')_
-_);_
+CREATE TABLE user (
+   id INT(10) NOT NULL,
+   name VARCHAR(50) NOT NULL,
+   age INT(3) NOT NULL,
+   PRIMARY KEY ('id')
+);
 
 4、在工程中建立相关的pojo类
-`public class User {`
-	`private Integer id;`
-	`private String name;`
-	`private int age;`
+
+public class User {
+	private Integer id;
+	private String name;
+	private int age;
 	
-	`public User(Integer id, String name, int age) {`
-		`this.id = id;`
-		`this.name = name;`
-		`this.age = age;`
-	`}`
+	public User(Integer id, String name, int age) {
+		this.id = id;
+		this.name = name;
+		this.age = age;
+	}
 	
-	`public User() {`
-		`super();`
-	`}`
+	public User() {
+		super();
+	}
 	
-	`public Integer getId() {`
-		`return id;`
-	`}`
-	`public void setId(Integer id) {`
-		`this.id = id;`
-	`}`
-	`public String getName() {`
-		`return name;`
-	`}`
-	`public void setName(String name) {`
-		`this.name = name;`
-	`}`
-	`public int getAge() {`
-		`return age;`
-	`}`
-	`public void setAge(int age) {`
-		`this.age = age;`
-	`}`
-	`@Override`
-	`public String toString() {`
-		`return "User [id=" + id + ", name=" + name + ", age=" + age + "]";`
-	`}`
-`}`
+	public Integer getId() {
+		return id;
+	}
+	public void setId(Integer id) {
+		this.id = id;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public int getAge() {
+		return age;
+	}
+	public void setAge(int age) {
+		this.age = age;
+	}
+	@Override
+	public String toString() {
+		return "User [id=" + id + ", name=" + name + ", age=" + age + "]";
+	}
+	
+}
 
 5、在项目的src目录下建立hibernate.cfg.xml（可以到包下拷贝，修改下相关的信息）
 <?xml version='1.0' encoding='utf-8'?>
