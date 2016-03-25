@@ -1,8 +1,8 @@
- 一. 项目中使用hibernate
-1、获取hibernate，官网地址http://hibernate.org/orm/downloads/
+#  一. 项目中使用hibernate
+## 1、获取hibernate，官网地址http://hibernate.org/orm/downloads/
 
-2、Hibernate工作流程
-获取它的configuration，通过configuration得到SessionFactory，通过SessionFactory得到session之后就可以操作数据库了。
+## 2、Hibernate工作流程
+### 获取它的configuration，通过configuration得到SessionFactory，通过SessionFactory得到session之后就可以操作数据库了。
 
 3、数据库中建立表（这里使用mysql数据库）
 CREATE TABLE user (
