@@ -56,6 +56,7 @@ public class User {
 }
 
 5、在项目的src目录下建立hibernate.cfg.xml（可以到包下拷贝，修改下相关的信息）
+
 <?xml version='1.0' encoding='utf-8'?>
 <!DOCTYPE hibernate-configuration PUBLIC
         "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
@@ -89,6 +90,7 @@ public class User {
 </hibernate-configuration>
 
 6、在pojo类同级目录下建立xxx.hbm.Xml（可以到包下拷贝，修改相关信息）
+
 <?xml version="1.0"?>
 <!DOCTYPE hibernate-mapping PUBLIC 
 	"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
@@ -105,6 +107,7 @@ public class User {
 </hibernate-mapping>
 
 7、好已经搭建完成可以开始测试了
+
 public static void main(String[] args){
 	User u = new User();
 	u.setId(3);
